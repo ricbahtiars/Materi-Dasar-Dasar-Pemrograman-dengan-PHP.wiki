@@ -45,7 +45,7 @@ Bahasa Pemrograman yang dikuasai (PASCAL/DELPHI, C/C++, Visual Basic)
 
 **Output :**
 
-<img width="449" alt="7" src="https://user-images.githubusercontent.com/62317618/84505500-0553f580-ace8-11ea-9c73-8746d293e4ae.PNG">
+<img width="350" alt="8" src="https://user-images.githubusercontent.com/62317618/84505503-071db900-ace8-11ea-877f-c60cc165dadf.PNG">
 
 **Penjelasan :**
 
@@ -54,7 +54,8 @@ from action : merujuk pada file tabel output
 method : merujuk pada penamaan alias pada file output
 
 >membuat penanganan input di PHP, PHP dapat menangani variabel input melalui dua macam environment variabel yaitu $_GET dan $_POST. Kali ini kita akan menggunakan variabel $_POST, kode PHP-nya sebagai berikut :
-<img width="350" alt="8" src="https://user-images.githubusercontent.com/62317618/84505503-071db900-ace8-11ea-877f-c60cc165dadf.PNG">
+<img width="449" alt="7" src="https://user-images.githubusercontent.com/62317618/84505500-0553f580-ace8-11ea-9c73-8746d293e4ae.PNG">
+
 
 ** Output : **
 
